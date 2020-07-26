@@ -1,1 +1,1 @@
-<h1 style="text-align: center">Welcome to the CRT-IDE wiki!</h1>
+<h1 align=center>Welcome to the CRT-IDE wiki!</h1>
