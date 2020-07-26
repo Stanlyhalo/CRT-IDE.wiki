@@ -1,7 +1,7 @@
 <h1 align=center>Programming Documentation</h1>
 
 <ul>
-<li>[Getting Started](https://github.com/Stanlyhalo/CRT-IDE/wiki/PD-Getting-Started)</li>
+<li> [Getting Started](https://github.com/Stanlyhalo/CRT-IDE/wiki/PD-Getting-Started) </li>
 <li>[Namespaces]()</li>
 <ul>
 <li>[TERMINAL]()</li>
