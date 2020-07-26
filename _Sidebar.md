@@ -1,21 +1,21 @@
 <h1 align=center>Programming Documentation</h1>
 
 <ul>
-<li> [Getting Started](https://github.com/Stanlyhalo/CRT-IDE/wiki/PD-Getting-Started) </li>
-<li>[Namespaces]()</li>
+<li href="https://github.com/Stanlyhalo/CRT-IDE/wiki/PD-Getting-Started">Getting Started</li>
+<li href="">Namespaces</li>
 <ul>
-<li>[TERMINAL]()</li>
-<li>[BUFFER]()</li>
+<li href="">TERMINAL</li>
+<li href="">BUFFER</li>
 <ul>
-<li>[TEXT]()</li>
+<li href="">TEXT</li>
 </ul>
 </ul>
-<li>[Keywords]()</li>
-<li>[Keyword Starters]()</li>
-<li>[Connectors]()</li>
-<li>[Methods]()</li>
+<li href="">Keywords</li>
+<li href="">Keyword Starters</li>
+<li href="">Connectors</li>
+<li href="">Methods</li>
 
-<li>[Examples]()</li>
+<li href="">[Examples]()</li>
 </ul>
 
 <h1 align=center>Development</h1>
