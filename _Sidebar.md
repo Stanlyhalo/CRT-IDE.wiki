@@ -2,26 +2,26 @@
 
 IN DEVELOPMENT
 ====
-[X] File Menu
+- [X] File Menu
 
-[ ] Edit Menu
+- [ ] Edit Menu
 
-[ ] Compile Menu
+- [ ] Compile Menu
 
-[ ] Run Controls
+- [ ] Run Controls
 
-[X] Window Controls
+- [X] Window Controls
 
-[X] Script Editor
+- [X] Script Editor
 
-[ ] Script Interpreter
+- [ ] Script Interpreter
 
-[ ] Script Compiler
+- [ ] Script Compiler
 
-[ ] Logger
+- [ ] Logger
 
 PLANNED
 ====
-Debugger
-Preferences
-Keybinds
+- Debugger
+- Preferences
+- Keybinds
