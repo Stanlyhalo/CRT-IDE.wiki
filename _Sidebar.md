@@ -6,6 +6,7 @@
 <li><a href="https://github.com/Stanlyhalo/CRT-IDE/wiki/Interface">Interface</a></li>
 </ul>
 
+***
 <h1 align=center>Programming Documentation</h1>
 
 <ul>
@@ -19,6 +20,7 @@
 <li><a href="https://github.com/Stanlyhalo/CRT-IDE/tree/master/examples">Examples</a></li>
 </ul>
 
+***
 <h1 align=center>Development</h1>
 
 IN DEVELOPMENT
