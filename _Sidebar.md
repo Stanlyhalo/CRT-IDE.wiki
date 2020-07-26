@@ -1,6 +1,6 @@
 <h1 align=center>Programming Documentation</h1>
 
-- [Duck Duck Go](https://duckduckgo.com)
+- [Getting Started](https://duckduckgo.com)
 
 <h1 align=center>Development</h1>
 
