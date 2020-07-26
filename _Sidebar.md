@@ -1,6 +1,7 @@
 <h1 align=center>Programming Documentation</h1>
 
-- [Getting Started](https://duckduckgo.com)
+- [Getting Started](https://github.com/Stanlyhalo/CRT-IDE/wiki/PD-Getting-Started)
+- [Namespaces]()
 
 <h1 align=center>Development</h1>
 
